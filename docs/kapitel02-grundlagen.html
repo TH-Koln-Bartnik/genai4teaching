@@ -638,8 +638,17 @@ div.csl-indent {
 </div>
 <div class="callout-body-container callout-body">
 <p><em>Ordnen Sie die Begriffe den korrekten Definitionen zu!</em> Am Start wählen Sie zwischen <em>Grundbegriffen</em> und dem Level <em>Fortgeschritten</em> mit Agenten-Begriffen und einer Diagnose-Runde zu typischen Problemen wie <em>Cognitive Debt</em>, <em>Sycophancy</em> oder <em>Prompt Injection</em>.</p>
+<div id="fig-qr-grundbegriffe" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-cap-location="top">
+<figure class="quarto-float quarto-float-fig figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-qr-grundbegriffe-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;2.1: Lernspiel: Grundbegriffe
+</figcaption>
+<div aria-describedby="fig-qr-grundbegriffe-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <iframe loading="lazy" src="interactions/llm-game-standalone.html" width="100%" height="700px" frameborder="0">
 </iframe>
+</div>
+</figure>
+</div>
 </div>
 </div>
 <section id="sec-sprachmodell" class="level3" data-number="2.1.1">
@@ -650,14 +659,23 @@ div.csl-indent {
 <h3 data-number="2.1.2" class="anchored" data-anchor-id="sec-harness"><span class="header-section-number">2.1.2</span> Was sich seit 2022 geändert hat</h3>
 <p>Wer 2022 mit ChatGPT gearbeitet hat und 2026 einem Agenten einen Rechercheauftrag gibt, erlebt zwei verschiedene Werkzeuge. Am Prinzip des Sprachmodells hat sich wenig geändert; gewachsen ist die Schicht um das Modell. Sie hat Werkzeuge (<em>tools</em>) und Gedächtnis (<em>memory</em>) hinzugewonnen, und aus beiden folgt ein Drittes: Das Modell darf mehr Arbeitsschritte selbst wählen. Für diese Schicht setzt sich der Name <strong>Harness</strong> durch, für das, was beim Arbeiten aus Modell und Harness entsteht, der Name <strong>Agent</strong>.</p>
 <p>Geben Sie zuerst Ihre Vorhersage ab und klicken Sie sich dann durch die Schritte.</p>
+<div id="fig-harness-schichten" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-cap-location="top">
+<figure class="quarto-float quarto-float-fig figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-harness-schichten-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;2.2: Wachsende Umgebung um das Sprachmodell
+</figcaption>
+<div aria-describedby="fig-harness-schichten-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <iframe loading="lazy" src="interactions/harness-schichten.html" width="100%" height="820px" frameborder="0" title="Animation: Wie Werkzeuge, Gedächtnis und Autonomie als Harness um das Modell gewachsen sind">
 </iframe>
+</div>
+</figure>
+</div>
 <p>Die drei Begriffe lassen sich am Bild des Fuhrwerks auseinanderhalten (<a href="#tbl-modell-harness-agent" class="quarto-xref">Tabelle&nbsp;<span>2.1</span></a>): Das Modell ist das Pferd, der Harness das Geschirr, der Agent das Gespann in Fahrt, und der Mensch sitzt auf dem Bock. Das englische <em>harness</em> heißt Geschirr; dasselbe Pferd zieht mit anderem Geschirr einen Pflug oder eine Kutsche, und dasselbe Modell wird mit anderem Harness zum Lerntutor oder zum Karriereberater. Als <em>Advance Organizer</em> gibt das Bild den Einzelbegriffen einen Ort zum Andocken <span class="citation" data-cites="ausubel1960">(<a href="#ref-ausubel1960" role="doc-biblioref">Ausubel, 1960</a>)</span>.</p>
 <div class="tabelle-scroll">
 <div id="tbl-modell-harness-agent" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[16,28,28,28]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-modell-harness-agent-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabelle&nbsp;2.1: Modell, Harness und Agent: zwei Bauteile und eine Betriebsweise (eigene Zusammenstellung).
+Tabelle&nbsp;2.1: Modell, Harness und Agent<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a>
 </figcaption>
 <div aria-describedby="tbl-modell-harness-agent-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -750,25 +768,25 @@ Tabelle&nbsp;2.1: Modell, Harness und Agent: zwei Bauteile und eine Betriebsweis
 </section>
 <section id="sec-model-choice" class="level2" data-number="2.2">
 <h2 data-number="2.2" class="anchored" data-anchor-id="sec-model-choice"><span class="header-section-number">2.2</span> Welches Modell?</h2>
-<p><strong>Was für Sprachmodelle gibt es?</strong> Hinter der Flut an Produktnamen stehen wenige Klassen, und zwei Fragen sortieren sie: Wie leistungsfähig ist das Modell, und wer hat die Daten in der Hand (<a href="#fig-modellklassen" class="quarto-xref">Abbildung&nbsp;<span>2.1</span></a>)? Die großen KI-Labore bieten <strong>große geschlossene Modelle</strong> an, deren Gewichte beim Anbieter bleiben, und daneben <strong>kleine Varianten</strong>, die in den kostenlosen Zugängen den Standard stellen. <strong>Frontier-Modelle</strong> heißen nur die wenigen an der Spitze der Ranglisten <span class="citation" data-cites="fmf2026about">(<a href="#ref-fmf2026about" role="doc-biblioref">Frontier Model Forum, 2026</a>)</span>. Die großen Modelle sind <strong>Reasoning-Modelle</strong>: Sie denken vor der Antwort in mehreren Schritten nach, wie lange, lässt sich als Denkstufe (<em>reasoning effort</em>) einstellen. <strong>Offene Modelle</strong> (<em>open-weight models</em>) legen ihre Gewichte offen und laufen auf eigenen Rechnern; die besten lagen 2026 im Mittel vier Monate hinter der Frontier <span class="citation" data-cites="edwards2026openclosed">(<a href="#ref-edwards2026openclosed" role="doc-biblioref">Edwards &amp; Emberson, 2026</a>)</span>.</p>
+<p><strong>Was für Sprachmodelle gibt es?</strong> Hinter der Flut an Produktnamen stehen wenige Klassen, und zwei Fragen sortieren sie: Wie leistungsfähig ist das Modell, und wer hat die Daten in der Hand (<a href="#fig-modellklassen" class="quarto-xref">Abbildung&nbsp;<span>2.3</span></a>)? Die großen KI-Labore bieten <strong>große geschlossene Modelle</strong> an, deren Gewichte beim Anbieter bleiben, und daneben <strong>kleine Varianten</strong>, die in den kostenlosen Zugängen den Standard stellen. <strong>Frontier-Modelle</strong> heißen nur die wenigen an der Spitze der Ranglisten <span class="citation" data-cites="fmf2026about">(<a href="#ref-fmf2026about" role="doc-biblioref">Frontier Model Forum, 2026</a>)</span>. Die großen Modelle sind <strong>Reasoning-Modelle</strong>: Sie denken vor der Antwort in mehreren Schritten nach, wie lange, lässt sich als Denkstufe (<em>reasoning effort</em>) einstellen. <strong>Offene Modelle</strong> (<em>open-weight models</em>) legen ihre Gewichte offen und laufen auf eigenen Rechnern; die besten lagen 2026 im Mittel vier Monate hinter der Frontier <span class="citation" data-cites="edwards2026openclosed">(<a href="#ref-edwards2026openclosed" role="doc-biblioref">Edwards &amp; Emberson, 2026</a>)</span>.</p>
 <div id="fig-modellklassen" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="htbp">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-modellklassen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/druck/modellwahl-klassen.svg" class="img-fluid figure-img" style="width:92.0%" data-fig-pos="htbp">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-modellklassen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Abbildung&nbsp;2.1: Vier Modellklassen nach Leistung und Kontrolle über die Daten. Wie groß der Rückstand der offenen Modelle ausfällt, hängt am gewählten Leistungstest; die Werte stammen aus <span class="citation" data-cites="edwards2026openclosed">Edwards &amp; Emberson (<a href="#ref-edwards2026openclosed" role="doc-biblioref">2026</a>)</span> und <span class="citation" data-cites="somala2025consumergpu">Somala &amp; Emberson (<a href="#ref-somala2025consumergpu" role="doc-biblioref">2025</a>)</span>. Hochschulzugänge wie KI:connect.nrw bieten beide Zeilen. Eigene Darstellung.
+Abbildung&nbsp;2.3: Modellklassen nach Leistung und Datenkontrolle<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a>
 </figcaption>
 </figure>
 </div>
-<p><strong>Was kauft ein Abonnement?</strong> Die großen Anbieter staffeln ihre Preise in drei Stufen: kostenlos, rund 20 € und rund 100 € im Monat.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> Der Schritt auf 20 € öffnet das große Modell mit hoher Denkstufe, den Recherche-Agenten und die Arbeit in Projekten; der Schritt auf 100 € kauft kaum ein klügeres Modell, sondern Menge, etwa das Fünffache an Nachrichten und Agentenzeit (<a href="#fig-abo-stufen" class="quarto-xref">Abbildung&nbsp;<span>2.2</span></a>) <span class="citation" data-cites="mollick2026guide">(<a href="#ref-mollick2026guide" role="doc-biblioref">E. Mollick, 2026a</a>)</span>. Wer beurteilen will, was die Modelle können, etwa für die eigenen Prüfungen, bezahlt deshalb ein bis zwei Monate lang die 20-€-Stufe; die kostenlosen Zugänge zeigen ein zu schwaches Bild.</p>
-<div id="fig-abo-stufen" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-scap="Was ein Abo kauft" data-fig-pos="htbp">
+<p><strong>Was kauft ein Abonnement?</strong> Die großen Anbieter staffeln ihre Preise in drei Stufen: kostenlos, rund 20 € und rund 100 € im Monat.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> Der Schritt auf 20 € öffnet das große Modell mit hoher Denkstufe, den Recherche-Agenten und die Arbeit in Projekten; der Schritt auf 100 € kauft kaum ein klügeres Modell, sondern Menge, etwa das Fünffache an Nachrichten und Agentenzeit (<a href="#fig-abo-stufen" class="quarto-xref">Abbildung&nbsp;<span>2.4</span></a>) <span class="citation" data-cites="mollick2026guide">(<a href="#ref-mollick2026guide" role="doc-biblioref">E. Mollick, 2026a</a>)</span>. Wer beurteilen will, was die Modelle können, etwa für die eigenen Prüfungen, bezahlt deshalb ein bis zwei Monate lang die 20-€-Stufe; die kostenlosen Zugänge zeigen ein zu schwaches Bild.</p>
+<div id="fig-abo-stufen" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="htbp">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-abo-stufen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/druck/modellwahl-stufen.svg" class="img-fluid figure-img" style="width:92.0%" data-fig-scap="Was ein Abo kauft" data-fig-pos="htbp">
+<img src="images/druck/modellwahl-stufen.svg" class="img-fluid figure-img" style="width:92.0%" data-fig-pos="htbp">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-abo-stufen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Abbildung&nbsp;2.2: Was ein Abo kauft: Ab rund 20 € im Monat arbeitet das große Modell mit hoher Denkstufe; die 100-€-Stufe bringt dasselbe Modell mit etwa fünfmal so viel Kontingent. Eigene Darstellung nach den Preisseiten von OpenAI, Anthropic und Google, Stand Oktober 2026, und <span class="citation" data-cites="mollick2026guide">E. Mollick (<a href="#ref-mollick2026guide" role="doc-biblioref">2026a</a>)</span>.
+Abbildung&nbsp;2.4: Abo-Stufen der großen Anbieter<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a>
 </figcaption>
 </figure>
 </div>
@@ -776,8 +794,17 @@ Abbildung&nbsp;2.2: Was ein Abo kauft: Ab rund 20 € im Monat arbeitet das gro�
 <p><strong>Welches Modell für welche Aufgabe?</strong> Drei Fragen führen zur Wahl. Zuerst die Daten: Personenbezogene Daten, Prüfungsleistungen und unveröffentlichte Forschung gehören in einen Hochschulzugang oder in ein offenes Modell auf dem eigenen Rechner. Dann die Aufgabe: Für eine kurze Frage genügt ein kleines Modell, für eine Lerneinheit oder ein selbst gebautes Werkzeug braucht es das große Modell mit hoher Denkstufe. Zuletzt die Häufigkeit: Wer täglich mit Agenten arbeitet, braucht eine Stufe mehr. Über allen drei Fragen steht eine Prüfregel: Muss das Ergebnis stimmen und lässt es sich nicht selbst prüfen, gehört die Aufgabe an das größte Modell mit der höchsten Denkstufe, und ein Mensch prüft das Ergebnis.</p>
 <p><strong>Offene Modelle auf dem eigenen Laptop.</strong> Ein lokales Modell ist die eigene Küche statt des Lieferdienstes: Nichts verlässt das Haus, dafür sind die Töpfe kleiner. Kleine Modelle fassen gut zusammen und formulieren um, rechnen in mehreren Schritten aber unzuverlässig; sie gehören an Aufgaben, bei denen die Daten das Gerät nicht verlassen sollen und eine Stichprobe das Ergebnis prüft.</p>
 <p>Der folgende Entscheidungsbaum führt Frage für Frage zu Modellklasse und Preisstufe.</p>
+<div id="fig-modellwahl-baum" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-cap-location="top">
+<figure class="quarto-float quarto-float-fig figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-modellwahl-baum-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;2.5: Entscheidungsbaum zur Modellwahl
+</figcaption>
+<div aria-describedby="fig-modellwahl-baum-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <iframe loading="lazy" src="interactions/modellwahl-baum.html" width="100%" height="820px" frameborder="0" title="Entscheidungsbaum: Welches Modell für welche Aufgabe?">
 </iframe>
+</div>
+</figure>
+</div>
 <div class="callout callout-style-default callout-note callout-titled" title="Stand November 2026">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -788,12 +815,12 @@ Abbildung&nbsp;2.2: Was ein Abo kauft: Ab rund 20 € im Monat arbeitet das gro�
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Die folgende Übersicht hält fest, welche Modelle im November 2026 die Klassen aus <a href="#fig-modellklassen" class="quarto-xref">Abbildung&nbsp;<span>2.1</span></a> füllten und was die Stufen aus <a href="#fig-abo-stufen" class="quarto-xref">Abbildung&nbsp;<span>2.2</span></a> kosteten. Namen und Preise ändern sich, Klassen und Stufen bleiben.</p>
+<p>Die folgende Übersicht hält fest, welche Modelle im November 2026 die Klassen aus <a href="#fig-modellklassen" class="quarto-xref">Abbildung&nbsp;<span>2.3</span></a> füllten und was die Stufen aus <a href="#fig-abo-stufen" class="quarto-xref">Abbildung&nbsp;<span>2.4</span></a> kosteten. Namen und Preise ändern sich, Klassen und Stufen bleiben.</p>
 <div class="tabelle-scroll">
 <div id="tbl-modellstand" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-modellstand-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabelle&nbsp;2.2: Modelle und Preisstufen im November 2026. Preise laut Preisseiten der Anbieter, Stand Oktober 2026, Euro-Beträge einschließlich Mehrwertsteuer. Quellen: <span class="citation" data-cites="openai2026pricing">OpenAI (<a href="#ref-openai2026pricing" role="doc-biblioref">2026a</a>)</span>, <span class="citation" data-cites="anthropic2026pricing">Anthropic (<a href="#ref-anthropic2026pricing" role="doc-biblioref">2026a</a>)</span>, <span class="citation" data-cites="google2026aiplans">Google (<a href="#ref-google2026aiplans" role="doc-biblioref">2026b</a>)</span>, <span class="citation" data-cites="mistral2026pricing">Mistral AI (<a href="#ref-mistral2026pricing" role="doc-biblioref">2026</a>)</span>, <span class="citation" data-cites="rwthitc2026changes">IT Center der RWTH Aachen (<a href="#ref-rwthitc2026changes" role="doc-biblioref">2026</a>)</span>.
+Tabelle&nbsp;2.2: Modelle und Preisstufen, November 2026<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a>
 </figcaption>
 <div aria-describedby="tbl-modellstand-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -946,7 +973,7 @@ window.addEventListener("message", function (e) {
 <div id="tbl-einschraenkungen" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[22,40,38]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-einschraenkungen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabelle&nbsp;2.3: Sechs gezielte Einschränkungen in didaktischen Prompts. Eigene Darstellung; die Formulierungen stammen aus den Prompts in Anhang A
+Tabelle&nbsp;2.3: Einschränkungen in didaktischen Prompts<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a>
 </figcaption>
 <div aria-describedby="tbl-einschraenkungen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -1035,8 +1062,17 @@ Tabelle&nbsp;2.3: Sechs gezielte Einschränkungen in didaktischen Prompts. Eigen
 </div>
 <div class="callout-body-container callout-body">
 <p>Scrollen Sie nach unten, wählen Sie „Los geht’s!“ und dann nacheinander die Interaktionen für LLM, RAG und Agent, und beantworten Sie die Fragen.</p>
+<div id="fig-qr-llm-rag-agent" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-cap-location="top">
+<figure class="quarto-float quarto-float-fig figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-qr-llm-rag-agent-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;2.6: Lernspiel: LLM, RAG oder Agent?
+</figcaption>
+<div aria-describedby="fig-qr-llm-rag-agent-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <iframe loading="lazy" src="interactions/llm-rag-agent-game.html" width="100%" height="700px" frameborder="0">
 </iframe>
+</div>
+</figure>
+</div>
 </div>
 </div>
 <p>In der Lehre stellt RAG Fachtexte oder aktuelle Informationen bereit. In einem Geschichtskurs etwa beantwortet NotebookLM Fragen allein aus einem historischen Tagebuch und erzeugt daraus Material bis hin zu Podcasts <span class="citation" data-cites="huffman2024">(<a href="#ref-huffman2024" role="doc-biblioref">Huffman &amp; Hutson, 2024</a>)</span>. Wie Studierende mit Unternehmen Assistenten auf Firmendokumenten bauen, zeigt <a href="kapitel07-artefakte.html#sec-fall-unternehmen" class="quarto-xref"><span>Kapitel 7.3.5</span></a>.</p>
@@ -1057,8 +1093,17 @@ Tabelle&nbsp;2.3: Sechs gezielte Einschränkungen in didaktischen Prompts. Eigen
 </div>
 <p>Die folgende Animation baut den Weg vom Chatbot zum Agenten in dreizehn Schritten auf; die Bildfolge stammt von <span class="citation" data-cites="grootendorst2025agents">Grootendorst (<a href="#ref-grootendorst2025agents" role="doc-biblioref">2025</a>)</span>, die Schleife aus Denken, Handeln und Beobachten von <span class="citation" data-cites="yao2023react">Yao et al. (<a href="#ref-yao2023react" role="doc-biblioref">2023</a>)</span>.</p>
 <p>Geben Sie zuerst Ihre Vorhersage ab und klicken Sie sich dann durch die Schritte.</p>
+<div id="fig-chatbot-zu-agent" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-cap-location="top">
+<figure class="quarto-float quarto-float-fig figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-chatbot-zu-agent-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;2.7: Vom Chatbot zum Agenten
+</figcaption>
+<div aria-describedby="fig-chatbot-zu-agent-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <iframe loading="lazy" src="interactions/chatbot-zu-agent.html" width="100%" height="1050px" frameborder="0" title="Animation: Vom Chatbot zum Agenten, wie der Spielraum des Modells über den Ablauf wächst">
 </iframe>
+</div>
+</figure>
+</div>
 <p><span style="overflow-wrap: anywhere;">Wer die Unterscheidung an Beispielantworten weiter üben will, findet ein zweites Lernspiel online: <a href="https://th-koln-bartnik.github.io/genai4teaching/interactions/llm-agent-patterns-matching.html" class="uri">https://th-koln-bartnik.github.io/genai4teaching/interactions/llm-agent-patterns-matching.html</a>.</span></p>
 </section>
 <section id="sec-agenten-praxis" class="level3" data-number="2.4.2">
@@ -1066,14 +1111,23 @@ Tabelle&nbsp;2.3: Sechs gezielte Einschränkungen in didaktischen Prompts. Eigen
 <p>Ein Agent legt allein eine längere Strecke zurück als ein Chat, Minuten oder Stunden statt Sekunden. Drei Bausteine des äußeren Harness kommen dabei in der Lehre besonders oft vor.</p>
 <p>Ein <strong>Skill</strong> ist eine Gebrauchsanweisung, die der Agent bei Bedarf liest, etwa die Regeln, wie Folien oder Übungsaufgaben in unserem Kurs aussehen. Er ist Standardarbeit für den Agenten, wie die Produktion sie kennt <span class="citation" data-cites="spear1999">(<a href="#ref-spear1999" role="doc-biblioref">Spear &amp; Bowen, 1999</a>)</span>. Damit fünfzig installierte Skills das Kontextfenster nicht füllen, liest der Agent zunächst nur Name und Kurzbeschreibung und lädt die Anleitung erst, wenn eine Anfrage passt <span class="citation" data-cites="zhang2025skills">(<a href="#ref-zhang2025skills" role="doc-biblioref">Zhang et al., 2025</a>)</span>.</p>
 <p>Geben Sie zuerst Ihre Vorhersage ab und klicken Sie sich dann durch die Schritte.</p>
+<div id="fig-skills-handbuch" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-cap-location="top">
+<figure class="quarto-float quarto-float-fig figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-skills-handbuch-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;2.8: Stufenweises Laden von Skills
+</figcaption>
+<div aria-describedby="fig-skills-handbuch-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <iframe loading="lazy" src="interactions/skills-handbuch.html" width="100%" height="820px" frameborder="0" title="Animation: Ein Skill lädt sein Wissen erst, wenn es gebraucht wird">
 </iframe>
+</div>
+</figure>
+</div>
 <p>Der <strong>Werkzeuganschluss</strong> über MCP (<a href="#sec-harness" class="quarto-xref"><span>Kapitel 2.1.2</span></a>) ist die Stelle, an der die KI aufhört, ein Textfenster zu sein, und in unseren Systemen handelt: im Bibliothekskatalog, auf der Lernplattform, im Kalender. <strong>Eigene Quellen</strong> sind der häufigste Fall in der Lehre, als Projekt im Chat mit Skript und Musterlösungen oder als Tutor über RAG; ob die KI wirklich aus ihnen antwortet, prüfen Fragen, deren Antwort dort bewusst anders lautet als im Allgemeinwissen. <a href="#tbl-bausteine" class="quarto-xref">Tabelle&nbsp;<span>2.4</span></a> ordnet diese und zwei weitere Bausteine danach, was das Modell wann liest, denn diese Spalte entscheidet, wohin eine Regel gehört.</p>
 <div class="tabelle-scroll">
 <div id="tbl-bausteine" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[30,30,40]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-bausteine-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabelle&nbsp;2.4: Fünf Bausteine einer dauerhaften Arbeitsumgebung und was das Modell davon wann liest. Eigene Darstellung
+Tabelle&nbsp;2.4: Bausteine einer dauerhaften Arbeitsumgebung<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a>
 </figcaption>
 <div aria-describedby="tbl-bausteine-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -1127,8 +1181,17 @@ Tabelle&nbsp;2.4: Fünf Bausteine einer dauerhaften Arbeitsumgebung und was das 
 <h3 data-number="2.4.3" class="anchored" data-anchor-id="sec-agenten-gedaechtnis"><span class="header-section-number">2.4.3</span> Gedächtnis: Was ein Agent von einer Sitzung in die nächste mitnimmt</h3>
 <p>Ein Sprachmodell erinnert sich nicht. Alles, was es bei einer Antwort berücksichtigt, steht in seinem <strong>Kontextfenster</strong> (lateinisch <em>contexere</em>, zusammenweben): Prompt, Gesprächsverlauf, Dateien und die Ergebnisse seiner Werkzeuge. Das Kontextfenster ist ein Schreibtisch, kein Archiv: Was darauf liegt, sieht das Modell vollständig, was nicht darauf liegt, existiert für die Antwort nicht, und am Ende der Sitzung wird der Tisch abgeräumt. Ein Agent, der ein Semester lang Feedback schreibt, braucht deshalb ein Archiv und eine Regel, was wann auf den Tisch kommt.</p>
 <p>Vier Stufen haben sich herausgebildet: eine Anleitungsdatei, die der Agent zu Beginn jeder Sitzung liest; Werkzeuge, mit denen er selbst Erinnerungen notiert und nachliest; Skills, von denen zunächst nur die Kurzbeschreibung auf dem Tisch liegt; und ein gewöhnlicher Ordner mit Textdateien, den er durchsucht und pflegt. Von Stufe zu Stufe kommt weniger vorab auf den Tisch und mehr gezielt aus dem Archiv. Die vierte Stufe hat einen Nebeneffekt, der für die Lehre wichtiger ist als für die Technik: Einen Ordner mit Textdateien können Menschen öffnen, lesen und korrigieren.</p>
+<div id="fig-agenten-gedaechtnis" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-cap-location="top">
+<figure class="quarto-float quarto-float-fig figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-agenten-gedaechtnis-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;2.9: Vier Stufen des Agentengedächtnisses
+</figcaption>
+<div aria-describedby="fig-agenten-gedaechtnis-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <iframe loading="lazy" src="interactions/agenten-gedaechtnis.html" width="100%" height="620px" frameborder="0" title="Animation: Vier Stufen des Agenten-Gedächtnisses, von der Anleitungsdatei bis zum durchsuchbaren Ordner">
 </iframe>
+</div>
+</figure>
+</div>
 <p>Ein Gedächtnis ist etwas anderes als RAG: Bei RAG liest das Modell in Dokumenten, die wir ausgewählt haben; ins Gedächtnis schreibt der Agent selbst, und was er heute notiert, bestimmt, was er morgen für wahr hält. Wer das Gedächtnis liest und korrigiert, trägt die Verantwortung für das, was der Agent daraus macht (<a href="kapitel05-4d-phasen.html#sec-diligence" class="quarto-xref"><span>Kapitel 5.6</span></a>).</p>
 <div class="callout callout-style-default callout-note callout-titled" title="Anwendungsbeispiel: Ein falscher Eintrag überlebt das Gespräch">
 <div class="callout-header d-flex align-content-center">
@@ -1172,6 +1235,12 @@ Tabelle&nbsp;2.4: Fünf Bausteine einer dauerhaften Arbeitsumgebung und was das 
 <p>Die ganze Kette vom Text bis zum nächsten Token erzählt ein Film in neun Genres: Ein Film noir zerlegt den Text in Tokens, eine Naturdokumentation beringt sie mit Nummern, eine Quizshow lässt das nächste Token ziehen, und ein Gerichtsdrama verhandelt, warum wahrscheinlich nicht wahr heißt. Der Film hält an drei Stellen an und stellt eine Frage, bevor die nächste Szene sie auflöst; mit den Fragen dauert er etwa fünf Minuten. Die Idee stammt von Ethan Mollick, der ein Sprachmodell mit einem einzigen Prompt ein Video bauen ließ, das den Begriff Rekursion mit neun Stilwechseln erklärt <span class="citation" data-cites="mollick2026rekursion">(<a href="#ref-mollick2026rekursion" role="doc-biblioref">E. Mollick, 2026b</a>)</span>.</p>
 <p><span id="vid-naechstes-token-genres"></span></p>
 <p>Geben Sie zuerst Ihre Vorhersage ab und starten Sie dann den Film.</p>
+<div id="fig-video-token-genres" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-cap-location="top">
+<figure class="quarto-float quarto-float-fig figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-video-token-genres-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;2.10: Film: Das nächste Token in neun Genres
+</figcaption>
+<div aria-describedby="fig-video-token-genres-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <iframe loading="lazy" id="genrefilm-kap02-token-genres" src="interactions/genrefilm-player.html?film=kap02-token-genres" width="100%" height="900px" frameborder="0" title="Film mit Haltepunkten: Das nächste Token in neun Genres"></iframe>
 <script>
 /* Der Player meldet seine Inhaltshöhe; so bleibt unter dem Rahmen kein Leerraum und im Rahmen kein Scrollbalken. */
@@ -1180,6 +1249,9 @@ window.addEventListener("message", function (e) {
   var f = document.getElementById(d.id); if (f && d.h > 200) f.style.height = (d.h + 2) + "px";
 });
 </script>
+</div>
+</figure>
+</div>
 <div class="callout callout-style-default callout-note callout-titled" title="So entstand dieser Film">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1603,7 +1675,13 @@ Zheng, M., Pei, J., Logeswaran, L., Lee, M., &amp; Jurgens, D. (2024). When <spa
 <section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
 <hr>
 <ol>
-<li id="fn1"><p>Stand Oktober 2026, Monatspreise einschließlich Mehrwertsteuer: ChatGPT Plus 23 €, Google AI Pro 21,99 €, Claude Pro 20 US-$ zuzüglich Steuer; ChatGPT Pro 103 €, Google AI Ultra 99,99 €, Claude Max 100 US-$ zuzüglich Steuer. Quellen: <span class="citation" data-cites="openai2026pricing">OpenAI (<a href="#ref-openai2026pricing" role="doc-biblioref">2026a</a>)</span>, <span class="citation" data-cites="anthropic2026pricing">Anthropic (<a href="#ref-anthropic2026pricing" role="doc-biblioref">2026a</a>)</span>, <span class="citation" data-cites="google2026aiplans">Google (<a href="#ref-google2026aiplans" role="doc-biblioref">2026b</a>)</span>.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn1"><p>Zwei Bauteile und eine Betriebsweise; eigene Zusammenstellung.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Wie groß der Rückstand der offenen Modelle ausfällt, hängt am gewählten Leistungstest; die Werte stammen aus <span class="citation" data-cites="edwards2026openclosed">Edwards &amp; Emberson (<a href="#ref-edwards2026openclosed" role="doc-biblioref">2026</a>)</span> und <span class="citation" data-cites="somala2025consumergpu">Somala &amp; Emberson (<a href="#ref-somala2025consumergpu" role="doc-biblioref">2025</a>)</span>. Hochschulzugänge wie KI:connect.nrw bieten beide Zeilen. Eigene Darstellung.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Stand Oktober 2026, Monatspreise einschließlich Mehrwertsteuer: ChatGPT Plus 23 €, Google AI Pro 21,99 €, Claude Pro 20 US-$ zuzüglich Steuer; ChatGPT Pro 103 €, Google AI Ultra 99,99 €, Claude Max 100 US-$ zuzüglich Steuer. Quellen: <span class="citation" data-cites="openai2026pricing">OpenAI (<a href="#ref-openai2026pricing" role="doc-biblioref">2026a</a>)</span>, <span class="citation" data-cites="anthropic2026pricing">Anthropic (<a href="#ref-anthropic2026pricing" role="doc-biblioref">2026a</a>)</span>, <span class="citation" data-cites="google2026aiplans">Google (<a href="#ref-google2026aiplans" role="doc-biblioref">2026b</a>)</span>.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>Was ein Abo kauft: Ab rund 20 € im Monat arbeitet das große Modell mit hoher Denkstufe; die 100-€-Stufe bringt dasselbe Modell mit etwa fünfmal so viel Kontingent. Eigene Darstellung nach den Preisseiten von OpenAI, Anthropic und Google, Stand Oktober 2026, und <span class="citation" data-cites="mollick2026guide">E. Mollick (<a href="#ref-mollick2026guide" role="doc-biblioref">2026a</a>)</span>.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>Preise laut Preisseiten der Anbieter, Stand Oktober 2026, Euro-Beträge einschließlich Mehrwertsteuer. Quellen: <span class="citation" data-cites="openai2026pricing">OpenAI (<a href="#ref-openai2026pricing" role="doc-biblioref">2026a</a>)</span>, <span class="citation" data-cites="anthropic2026pricing">Anthropic (<a href="#ref-anthropic2026pricing" role="doc-biblioref">2026a</a>)</span>, <span class="citation" data-cites="google2026aiplans">Google (<a href="#ref-google2026aiplans" role="doc-biblioref">2026b</a>)</span>, <span class="citation" data-cites="mistral2026pricing">Mistral AI (<a href="#ref-mistral2026pricing" role="doc-biblioref">2026</a>)</span>, <span class="citation" data-cites="rwthitc2026changes">IT Center der RWTH Aachen (<a href="#ref-rwthitc2026changes" role="doc-biblioref">2026</a>)</span>.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p>Eigene Darstellung; die Formulierungen stammen aus den Prompts in Anhang A.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p>Mit dem Zeitpunkt, zu dem das Modell sie liest. Eigene Darstellung.<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
 </section>
 

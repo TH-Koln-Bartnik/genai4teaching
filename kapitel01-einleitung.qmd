@@ -52,6 +52,7 @@ Ein KI-Tutor verbessert das Lernen, sobald die Studierenden Zugang zu ihm erhalt
 ::: {.content-visible when-format="html"}
 Geben Sie zuerst Ihre Vorhersage ab und starten Sie dann den Film; an drei Stellen hält er an und fragt nach.
 
+::: {#fig-video-stuetzraeder fig-cap-location="top"}
 ```{=html}
 <iframe loading="lazy" id="genrefilm-kap02-stuetzraeder" src="interactions/genrefilm-player.html?film=kap02-stuetzraeder" width="100%" height="900px" frameborder="0" title="Film mit Haltepunkten: Stützräder – wie die Prompting-Ratschläge kamen und gingen"></iframe>
 <script>
@@ -63,6 +64,9 @@ window.addEventListener("message", function (e) {
 </script>
 ```
 
+Film: Aufstieg und Ende der Prompt-Tricks
+:::
+
 ::: {.callout-note title="So entstand dieser Film"}
 Der Bauauftrag passt in einen Satz: „Erzähle in neun Szenen, jede in einem anderen Filmgenre, wie die Prompting-Ratschläge von 2020 bis 2026 kamen und gingen, mit einem Prompt-Zettel als Hauptfigur und einer Quellenmarke je Szene.“
 Claude Code nutzte dafür die Bauanleitung des Token-Films aus @sec-gpt-bedeutung; jede Aussage ist einer geprüften Zeile in einer Quellenliste zugeordnet.
@@ -71,7 +75,9 @@ Die Schwäche: Neun Bilder pressen sechs Jahre in eine saubere Abfolge, und die 
 :::
 
 ::: {.content-visible unless-format="html"}
-![Neun Genres, eine Geschichte: Prompt-Tricks glichen Schwächen früherer Modelle aus und entfallen, sobald die Modelle sie nicht mehr brauchen. Standbilder aus einem Film von gut zweieinhalb Minuten mit drei Haltepunkten, erstellt mit Claude Code und HyperFrames 0.9.2 [@heygen2026hyperframes092]; Stimme KI-erzeugt (ElevenLabs v4); Quellenmarke je Szene: ■ Labor, ● Studie, ▲ Folklore. Den Film gibt es nur in der Online-Version: QR-Code scannen oder <https://th-koln-bartnik.github.io/genai4teaching/kapitel01-einleitung.html#vid-stuetzraeder> aufrufen.](images/druck/video-stuetzraeder.png){#fig-video-stuetzraeder width="100%" fig-pos="htbp"}
+![Film: Aufstieg und Ende der Prompt-Tricks[^abb-video-stuetzraeder]](images/druck/video-stuetzraeder.png){#fig-video-stuetzraeder width="100%" fig-pos="htbp"}
+
+[^abb-video-stuetzraeder]: Neun Genres, eine Geschichte: Prompt-Tricks glichen Schwächen früherer Modelle aus und entfallen, sobald die Modelle sie nicht mehr brauchen. Standbilder aus einem Film von gut zweieinhalb Minuten mit drei Haltepunkten, erstellt mit Claude Code und HyperFrames 0.9.2 [@heygen2026hyperframes092]; Stimme KI-erzeugt (ElevenLabs v4); Quellenmarke je Szene: ■ Labor, ● Studie, ▲ Folklore. Den Film gibt es nur in der Online-Version: QR-Code scannen oder <https://th-koln-bartnik.github.io/genai4teaching/kapitel01-einleitung.html#vid-stuetzraeder> aufrufen.
 
 **Selbsttest zum Film.** Beantworten Sie die drei Fragen, bevor Sie in [Anhang B](kapitel10-appendix05-loesungshinweise.qmd#sec-loesung-stuetzraeder) nachsehen.
 
@@ -89,7 +95,9 @@ Die Schwäche: Neun Bilder pressen sechs Jahre in eine saubere Abfolge, und die 
 
 **Genutzt wird vor allem auf den oberen Stufen.** Eine Auswertung von einer Million anonymisierter Chats mit Universitätskonto zeigt, dass Studierende die Modelle vor allem zum **Erstellen neuer Inhalte und zum Analysieren komplexer Themen** einsetzen, also auf den höheren Ebenen der Bloomschen Taxonomie (@fig-llm-nutzung-bloom) [@handa2025].
 
-![Drei Viertel der Gespräche verlangen Denkleistungen der höheren Stufen: Anteil der Gespräche von Studierenden mit Claude, in denen das Modell die jeweilige Stufe der Bloomschen Taxonomie zeigt. Daten: @handa2025; eigene Darstellung und Stufenbeschreibungen.](images/druck/bloom-nutzung.svg){#fig-llm-nutzung-bloom}
+![Studierendengespräche mit Claude nach Bloom-Stufe[^abb-llm-nutzung-bloom]](images/druck/bloom-nutzung.svg){#fig-llm-nutzung-bloom}
+
+[^abb-llm-nutzung-bloom]: Drei Viertel der Gespräche verlangen Denkleistungen der höheren Stufen: Anteil der Gespräche von Studierenden mit Claude, in denen das Modell die jeweilige Stufe der Bloomschen Taxonomie zeigt. Daten: @handa2025; eigene Darstellung und Stufenbeschreibungen.
 
 **Auf den produktiven Umgang fühlen sich viele Studierende noch schlecht vorbereitet, auch wenn die Hochschulen aufholen.** Das Angebot ihrer Hochschule zum Erwerb von KI-Kompetenzen bewerteten deutsche Studierende im Wintersemester 2025/26 mit 3,3 von 5 Sternen, ein Jahr zuvor mit 2,7; knapp ein Drittel vergab nur einen oder zwei Sterne (Stichproben wie oben) [@horstmann2026check; @che2025ki]. International hält nur ein knappes Drittel der Studierenden die eigenen Lehrenden für gut gerüstet, sie beim KI-Einsatz anzuleiten, und 57 Prozent finden die Hinweise zur KI-Nutzung bei ihren Prüfungen unzureichend (27.284 Studierende in 35 Ländern, 2026) [@dec2026survey]. Hochschulen müssen deshalb den Umgang mit den Werkzeugen lehren und, weil fast alle Studierenden KI auch für Prüfungsleistungen nutzen, ihre Prüfungen anpassen.
 :::
@@ -117,7 +125,11 @@ In Workshops mit Lehrenden zeigt sich: Auch wer KI häufig nutzt, nutzt sie meis
 
 [^aei-daten]: Datensatz `Anthropic/EconomicIndex` auf Hugging Face, Release vom 26. Juni 2026, Datei `aei_claude_ai_2026-06-26.csv`, Datenmonat Mai 2026, weltweit, Lizenz CC BY; abrufbar über [Hugging Face, Anthropic/EconomicIndex](https://huggingface.co/datasets/Anthropic/EconomicIndex). Auszug, Paarauswahl und Übersetzung: `scripts/aei-hoeher-tiefer.py` im Repositorium des Buchs.
 
+::: {#fig-spiel-hoeher-tiefer fig-cap-location="top"}
 <iframe loading="lazy" src="interactions/hoeher-tiefer-ki-aufgaben.html" width="100%" height="900px" frameborder="0" title="Leserübung: Höher oder tiefer – welche Arbeitsaufgabe kommt in Gesprächen mit Claude häufiger vor?"></iframe>
+
+Lernspiel: Höher oder tiefer
+:::
 
 **Die Daten zeigen Gesprächsinhalte, nicht die Menschen dahinter.** Was als Bewerten und Benoten zählt, kann eine Professorin ebenso geschrieben haben wie ein Student, der seinen Entwurf vorab prüfen lässt; und als Momentaufnahme eines Monats und eines Anbieters sagt der Index nichts darüber, welche Jobs KI verändert.
 
@@ -183,7 +195,9 @@ Auf der Ebene des Studiengangs kommen vier Hebel hinzu: Prüfungen nach den vier
 | **Anhänge** | | |
 | A Prompts (@sec-prompts), B Lösungshinweise (@sec-loesungshinweise) | Wie fange ich an, und wie prüfe ich mich? | Prompts und Lösungen zu Lernfragen und Übungen |
 
-: Aufbau des Buchs: acht Kapitel in zwei Teilen, ein Ausblick und zwei Anhänge. Eigene Darstellung. {#tbl-buchuebersicht}
+: Aufbau des Buchs[^tab-buchuebersicht] {#tbl-buchuebersicht}
+
+[^tab-buchuebersicht]: Acht Kapitel in zwei Teilen, ein Ausblick und zwei Anhänge. Eigene Darstellung.
 :::
 
 Welche Kapitel Sie brauchen, zeigen die [Lernpfade im Vorwort](index.qmd#sec-lernpfade). Was heute mit KI an Lehrmaterial entsteht, vom Film mit Haltepunkten bis zum Lernsong, zeigt [online eine Galerie im Vorwort](index.qmd#sec-neue-moeglichkeiten)[: QR-Code scannen oder <https://th-koln-bartnik.github.io/genai4teaching/interactions/galerie-vorwort.html> aufrufen]{.content-visible unless-format="html"}.
