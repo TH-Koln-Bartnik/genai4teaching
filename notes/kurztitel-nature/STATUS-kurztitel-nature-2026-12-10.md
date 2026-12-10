@@ -16,6 +16,17 @@ Auftrag Roman (10.12.): Titel von Abbildungen und Tabellen sind zu lang; Kurzfor
 - Achtung Umgebung: PDF-Lauf leert `docs/`; danach HTML neu rendern und `docs/downloads-*` per `git checkout` zurückholen. Cloud: `apt-get update` vor `texlive-fonts-extra texlive-lang-german`.
 - Download-PDF/EPUB in `docs/` **nicht** ersetzt (Konvention: nur nach Rückfrage). EPUB nicht gerendert.
 
+## Entscheidungen Roman (MC, 10.12.)
+- Merge nach `main`: ja, erledigt (`main` @ 7b593e3, fast-forward), online über GitHub Pages.
+- Medienpräfix („Film:“, „Lernspiel:“, „Widget:“ …) bleibt im Titel.
+- Download-PDF/EPUB noch nicht ersetzen, erst beim Endsatz für Logos.
+
+## Offen
+- Endsatz: 6 Fußnoten auf Folgeseite (`pruefe-bildfussnoten.py`).
+- Branches `kurztitel-fussnoten` und `kurztitel-nature` sind gemergt und können gelöscht werden.
+
+Ablage geprüft: Projekt ✓ / Repo ✓ (gepusht, gemergt: ja) / Tresorit ✗ (in dieser Sitzung kein Ordner verbunden)
+
 ## Titelliste
 | ID | Titel 14.11. | Neu (Druck) | Online |
 |---|---|---|---|
