@@ -72,6 +72,8 @@ Aufgaben von Lehrenden und Claude-Nutzung[^abb-onet-tasks]
 Eine erste Antwort geben die Nutzungsdaten des Anthropic Economic Index für Mai 2026 [@massenkoff2026cadences]: Nur 9 der 25 Aufgaben erscheinen dort überhaupt; für die übrigen 16, darunter Sprechstunden, Gremienarbeit und die Betreuung von Abschlussarbeiten, sind keine Werte veröffentlicht.
 Den höchsten Automatisierungsanteil hat das Erstellen, Durchführen und Bewerten von Prüfungen: In 60 % dieser Gespräche gibt der Mensch die Aufgabe an das Modell ab, statt mit ihm an ihr zu arbeiten, wobei Automatisierung hier nach @handa2025economic die Form des Gesprächs beschreibt und nicht die Verlagerung der Aufgabe selbst.
 Gespräche über Vorlesungen stuft der Index dagegen zu 92 % als Studium ein und nur zu 6 % als Arbeit; er ordnet Inhalte ein, keine Personen, doch das Muster passt zu Studierenden, die eine Vorlesung nacharbeiten, eher als zu Lehrenden, die eine vorbereiten.
+
+Für Forschungsaufgaben gibt es seit 2026 ein Gegenstück zu O\*NET: Der offene Datensatz SciNet beschreibt 7.262 Aufgaben aus 318 Teilfächern, jeweils mit Zeitaufwand und einer Einschätzung, wie gut ein KI-Modell sie erledigt [@althoff2026scinet]. Mit ihm haben @hermle2026scientific rund 207.000 Forschungssitzungen mit Claude eingeordnet: Auf Datenanalyse entfallen 34 % der Sitzungen, aber nur 28 % der Arbeitszeit von Forschenden; auf das Sammeln von Daten 12 % der Sitzungen gegenüber 29 % der Arbeitszeit. Beide Quellen stammen aus dem Umfeld des Anbieters und lassen die Lehre aus.
 :::
 
 Technik verändert typischerweise **Tätigkeiten** (*tasks*), selten ganze Berufe.
@@ -109,25 +111,31 @@ Film: Aufgabenmodell an Lehraufgaben[^abb-video-acemoglu-online]
 [^abb-video-acemoglu-online]: Video (60 s, ohne Ton): Automatisierung, Augmentierung und neue Aufgaben an den Aufgaben aus @tbl-acemoglu. Erstellt mit Claude Code und HyperFrames; die Kachelgrößen sind nicht gemessen.
 :::
 
-Zur KI wandern vor allem administrative und standardisierte Tätigkeiten: Prüfungen erstellen, durchführen und bewerten, Noten und Anwesenheit verwalten, Standardmaterialien und Literaturlisten zusammenstellen [@morgan2024; @naddaf2025; @ogunleye2024; @ou2024; @tutton2025].
+Zur KI wandern vor allem administrative und standardisierte Tätigkeiten [@morgan2024; @naddaf2025; @ogunleye2024; @ou2024; @tutton2025].
 Wie weit das beim Bewerten reicht, lässt sich inzwischen genau sagen. Sehfähige Sprachmodelle bewerten fotografierte handschriftliche Mathematik-Abgaben entlang der Rubriken der Lehrenden insgesamt zuverlässig, aber 87 % der verbleibenden Fehler des besten Modells sind **Transkriptionsfehler** (Handschrift lesen, gleichwertige Umformungen erkennen, Bildqualität), nicht falsch angewandte Bewertungskriterien [@levine2026]. Automatisiert wird also die Anwendung der Rubrik; die menschliche Arbeit verlagert sich auf Erfassung und Stichprobe, eine der neuen Aufgaben aus @tbl-acemoglu (zu den Grenzen KI-gestützten Benotens vgl. @sec-pruefen).
 
 ::: {.callout-tip .ez-pruefen title="Ihre Einschätzung prüfen"}
 *„Wenn ein Sprachmodell handschriftliche Abgaben falsch bewertet, liegt das meist am Lesen der Handschrift, nicht am Bewertungsraster.“* []{.ez-ihre data-ez="ez-k3b-1"}
 
-**Auflösung: ja.** Beim besten Modell gingen 87 % der verbleibenden Fehler auf das Lesen zurück, auf Handschrift, gleichwertige Umformungen und Bildqualität, nicht auf das Raster [@levine2026]. Untersucht wurden Mathematik-Abgaben. Wer Kurztests per Foto bewerten lässt, prüft deshalb in der Stichprobe zuerst, ob das Modell richtig gelesen hat.
+**Auflösung: ja** (für Mathematik-Abgaben untersucht). Wer Kurztests per Foto bewerten lässt, prüft in der Stichprobe zuerst, ob das Modell richtig gelesen hat.
 :::
 
-Unterstützt werden die Kernaufgaben: Vorlesungen und Seminare vorbereiten und halten, Studierende beraten, forschen und publizieren, etwa durch Literaturauswertung oder personalisierte Lerninhalte [@gottweis2025; @meincke2024; @mollick2024a; @mollick2023b; @schwarcz2025].
-Neu hinzu kommen KI-gestützte Lehrkonzepte, die Qualitätskontrolle KI-erzeugter Materialien, individuelle Lernpfade, die ethische und rechtliche Begleitung des KI-Einsatzes und die Weiterbildung des Personals [@dihan2025; @mollick2024; @mollick2024a].
+Unterstützt werden die Kernaufgaben, neu hinzu kommen vor allem Qualitätskontrolle und Betreuung KI-gestützter Angebote [@dihan2025; @gottweis2025; @meincke2024; @mollick2024; @mollick2024a; @mollick2023b; @schwarcz2025].
+In der Forschung setzen Wissenschaftlerinnen und Wissenschaftler Claude nach Daten des Anbieters vor allem für die Datenanalyse ein, kaum für die Ideenfindung, die sie selbst für den wichtigsten Schritt halten [@hermle2026scientific].
 
-Sicher ist damit nur, dass sich der **Aufgaben-Mix** verschiebt. Das ist nicht neu: Wer bestellt noch regelmäßig per Fernleihe, schickt Briefe oder kopiert in großem Umfang?
-Ob dabei **insgesamt Zeit frei wird, ist keineswegs sicher**, denn die neuen Aufgaben können die Ersparnis aufzehren. Ein Physik-Tutor-Bot [@kestin2025] oder eine Startup-Simulation, in der KI in mehreren Rollen beim Verbessern von Geschäftsplänen hilft [@mollick2024], verbessern die Lehre sichtlich, kosten aber Zeit für Einrichtung und Betreuung.
+Ob die KI eine Aufgabe übernehmen kann, sagt noch nicht, ob sich die Aufgabe aus dem Beruf herauslösen lässt, denn bezahlt wird der Beruf, nicht die Aufgabe [@garicano2026bundle].
+Ein **schwaches Bündel** (*weak bundle*)[]{#sb-k3-buendel} lässt sich zerlegen: Literaturliste und Notenverwaltung übernimmt ein Agent, ohne dass die übrige Lehre leidet.
+Ein **starkes Bündel** (*strong bundle*) verliert beim Zerlegen an Wert, weil seine Aufgaben einander brauchen [@garicano2026messy]: Wer selbst korrigiert, sieht, wo der Kurs die Studierenden verliert, und ändert die nächste Vorlesung.
+Drei Fragen zeigen, wie fest eine Aufgabe im Bündel sitzt. Lerne ich aus ihr etwas für eine andere Aufgabe? Muss ich für das Ergebnis geradestehen? Weiß ich vorab, welche Fälle kommen?
+Dreimal Nein spricht für ein schwaches Bündel; bei den fotografierten Kurztests lässt sich das Erfassen abgeben, die Note nicht.
+
+Sicher ist damit nur, dass sich der **Aufgaben-Mix** verschiebt.
+Ob dabei **insgesamt Zeit frei wird, ist keineswegs sicher**, denn die neuen Aufgaben können die Ersparnis aufzehren.[ Ein Physik-Tutor-Bot [@kestin2025] oder eine Startup-Simulation, in der KI in mehreren Rollen beim Verbessern von Geschäftsplänen hilft [@mollick2024], verbessern die Lehre sichtlich, kosten aber Zeit für Einrichtung und Betreuung.]{.content-visible when-format="html"}
 
 ::: {.callout-tip .ez-pruefen title="Ihre Einschätzung prüfen"}
 *„Wenn die KI Übungsblätter in einer Stunde statt einem Tag erstellt, haben Lehrende am Ende des Semesters Zeit gewonnen.“* []{.ez-ihre data-ez="ez-k4-1"}
 
-**Auflösung: eher nicht.** Sicher ist nur, dass sich der Aufgaben-Mix verschiebt: Einiges wandert zur KI, anderes geht schneller, und neue Aufgaben kommen hinzu, etwa die Qualitätskontrolle der Materialien und die Pflege eines Tutors. Ob am Ende Zeit übrig bleibt, hängt davon ab, wie viel diese neuen Aufgaben verschlingen; gemessen ist die Bilanz bisher nicht.
+**Auflösung: eher nicht.** Neue Aufgaben wie Qualitätskontrolle und Tutorpflege zehren die Ersparnis auf, und billigere Rückmeldung weckt Nachfrage nach mehr Rückmeldung. Gemessen ist die Bilanz bisher nicht.
 :::
 
 ## Wer macht was: Arbeitsweisen von Centaur bis dunkle Fabrik {#sec-arbeitsweisen}
@@ -151,6 +159,7 @@ Mit stärkeren Agenten sitzt der Mensch nicht mehr in jeder Schleife.
 Als **Beschwörer** (*conjurer*)[]{#sb-k3b-beschwoerer} weist er Agenten Arbeit zu und bewertet, was zurückkommt, ohne den Weg dorthin zu begleiten; Mollick hält das für die leistungsfähigste Arbeitsweise, aber auch für riskant, weil niemand mehr genau sieht, wie die KI zu ihren Ergebnissen kommt [@mollick2026charts].
 In der **Dämmerfabrik** (*twilight factory*)[]{#sb-k3b-daemmerfabrik} holt ein vermittelnder Agent Menschen nur hinzu, wenn eine Freigabe oder Fachwissen nötig ist; in der **dunklen Fabrik** (*dark factory*)[]{#sb-k3b-dunkle-fabrik} legen Menschen nur noch fest, was entstehen soll, und Maschinen führen aus und prüfen [@mollick2026agents].
 Das trägt nur dort, wo eine Maschine feststellen kann, ob ein Ergebnis stimmt, etwa bei Software mit automatischen Tests.
+Ökonomisch liegt dort die **Autonomieschwelle** (*autonomy threshold*; griechisch *autos*, selbst, und *nomos*, Gesetz)[]{#sb-k3-autonomieschwelle}: der Punkt, ab dem ein Mensch, der prüft und verantwortet, mehr kostet, als er dem Ergebnis hinzufügt [@garicano2026messy]. Je stärker das Bündel, desto höher liegt sie.
 Für die Lehre wiegt eine Folge am schwersten: Wer nur Freigaben und Ausnahmen bearbeitet, übt nie das Urteilen, das eine gute Freigabe voraussetzt, und die Fachleute, die künftig prüfen sollen, wachsen nicht nach [@mollick2026agents].
 @fig-ki-arbeitsweisen ordnet die fünf Arbeitsweisen den Schritten einer Aufgabe zu.
 
@@ -206,20 +215,18 @@ Lassen Sie das Modell dieselbe Zuordnung vornehmen: Wo Sie abweichen, steckt mei
 Die Konsequenz der Delegation ist weniger technisch als organisatorisch.
 Die Forschung zur Automatisierung hat lange vor den Sprachmodellen beschrieben, dass sich für jede Stufe einer Aufgabe getrennt festlegen lässt, wie viel die Maschine entscheidet und wo der Mensch das Steuer behält [@parasuraman2000].
 Für Agenten in der Lehre heißt das: Wir legen vor dem Start fest, an welchen Punkten der Ablauf anhält und auf uns wartet, bei einer Literaturrecherche etwa beim Quellenkorb, beim Rechercheplan und bei der Stichprobe von Aussagen, die wir gegen das Original halten.
+Das ist Führen nach dem Ausnahmeprinzip (*management by exception*): Die Routine läuft durch, nur der Sonderfall wandert zu der Person, die ihn beurteilen kann [@garicano2026messy].
 Je länger die Strecke ohne Blick, desto wichtiger werden diese Punkte.
 
-Jeder Haltepunkt kostet Zeit, und diese Zeit lässt sich nicht vervielfachen: Agenten kann man parallel starten, ihre Ergebnisse landen aber auf demselben Schreibtisch. Wie verschieden weit Organisationen dabei sind, zeigen Nutzungsdaten eines Programmier-Agenten: Bei seinen Organisationskunden arbeiten 67,4 % ohne parallele Agenten, bei OpenAI selbst steuern 28,6 % fünf oder mehr Agenten gleichzeitig [@johnston2026the]. Der Durchsatz eines Ablaufs richtet sich nach seiner langsamsten Station; kommen die Ergebnisse schneller zurück, als wir sie prüfen, füllt sich vor uns die Ablage, und ein weiterer Agent ändert daran nichts.
+Jeder Haltepunkt kostet Zeit, und diese Zeit lässt sich nicht vervielfachen: Agenten kann man parallel starten, ihre Ergebnisse landen aber auf demselben Schreibtisch.[ Wie verschieden weit Organisationen dabei sind, zeigen Nutzungsdaten eines Programmier-Agenten: Bei seinen Organisationskunden arbeiten 67,4 % ohne parallele Agenten, bei OpenAI selbst steuern 28,6 % fünf oder mehr Agenten gleichzeitig [@johnston2026the].]{.content-visible when-format="html"} Der Durchsatz eines Ablaufs richtet sich nach seiner langsamsten Station; kommen die Ergebnisse schneller zurück, als wir sie prüfen, füllt sich vor uns die Ablage, und ein weiterer Agent ändert daran nichts.
+Für die Qualität gilt dasselbe wie für das Tempo: In einer Kette von Schritten bestimmt das schwächste Glied den Wert des Ganzen [@kremer1993], und bei Petersen war das die überflogene Freigabe.
 
 :::: {.callout-note title="Anwendungsbeispiel: Die KI vervielfacht die Abgaben, nicht die Zeit zum Prüfen"}
-**Problem ohne KI.** Wer Aufgaben stellt, muss die Ergebnisse lesen, bewerten und zurückmelden. Dieser Teil der Arbeit wächst mit jeder Abgabe und lässt sich kaum beschleunigen.
+**Problem.** KI verbilligt das Erzeugen von Texten, Code und Entwürfen, nicht deren Prüfung. Mehr und längere Ergebnisse landen bei denselben Prüfenden.
 
-**Problem mit KI.** KI verbilligt das Erzeugen von Texten, Code und Entwürfen, nicht deren Prüfung. Mehr und längere Ergebnisse landen bei denselben Prüfenden.
-
-**Das Dilemma.** Zwei Arbeitspapiere aus dem Jahr 2026 zeigen diese Verschiebung außerhalb der Hochschule. Die monatlichen Bucherscheinungen haben sich von 2022 bis Ende 2025 verdreifacht; mehr als die Hälfte der Titel von 2025 enthält KI-Text, und im Schnitt verkaufen sich die Bücher seither schlechter und werden schlechter bewertet [@reimers2026books]. Forschende sparen nach eigener Angabe fast sieben Stunden pro Woche, melden aber einen wachsenden Stau ungetesteter Hypothesen und großen Bedarf, Ergebnisse zu prüfen [@codreanu2026science]. Der Engpass wandert zu dem Schritt, den die KI nicht übernimmt.
+**Das Dilemma.** Zwei Arbeitspapiere aus dem Jahr 2026 zeigen diese Verschiebung außerhalb der Hochschule. Die monatlichen Bucherscheinungen haben sich von 2022 bis Ende 2025 verdreifacht; mehr als die Hälfte der Titel von 2025 enthält KI-Text, und im Schnitt verkaufen sich die Bücher seither schlechter und werden schlechter bewertet [@reimers2026books]. Forschende sparen nach eigener Angabe fast sieben Stunden pro Woche, melden aber einen wachsenden Stau ungetesteter Hypothesen und großen Bedarf, Ergebnisse zu prüfen [@codreanu2026science]. In 58 US-Unternehmen, die Anthropic unter den eigenen Kunden befragte, war das Prüfen der KI-Ergebnisse der wiederkehrende Engpass [@wilmers2026working]. Der Engpass wandert zu dem Schritt, den die KI nicht übernimmt.
 
 **Was das für wirksames Lernen heißt.** *Befunde aus Buchmarkt und Wissenschaft, auf die Lehre übertragen; keine Lernwirkung gemessen.* In der Lehre ist dieser Schritt die Begutachtung. KI-Bewertung kann sie entlasten, ersetzt das menschliche Urteil aber noch nicht [@sapkota2026] (@sec-pruefen).
-
-Quellen: @reimers2026books; @codreanu2026science.
 
 ::::
 
@@ -231,12 +238,28 @@ Für die Lehre folgt daraus eine einfache Regel: Wir starten nur so viele Agente
 **Auflösung: eher ja.** Die langsamste Station bestimmt den Durchsatz, und das sind hier Sie: Ein weiterer Agent füllt nur die Ablage vor Ihnen, schnellere Entscheidungen leeren sie. Dass die KI das Erzeugen verbilligt, das Prüfen aber nicht, zeigen Buchmarkt und Wissenschaft im Anwendungsbeispiel oben. Wie stark vorab festgelegte Kriterien das Entscheiden beschleunigen, ist für die Lehre bisher nicht gemessen.
 :::
 
+::: {.content-visible when-format="html"}
+### Was beim Menschen bleibt: die Hochschule als Organisation {#sec-organisation}
+
+Eine Hochschule ist kein Fließband mit einem einzigen Ziel, sondern ein Bündnis von Gruppen mit berechtigten, aber widerstreitenden Zielen [@garicano2026messy]: Der Prüfungsausschuss will Rechtssicherheit, das Dekanat Auslastung, die Studierenden schnelle Rückmeldung, die Akkreditierung Nachweise. KI senkt die Kosten, Informationen zu suchen und Absprachen zu treffen. Wessen Ziel Vorrang hat, entscheidet sie nicht; diese Aufgabe bleibt bei Menschen mit Amt und Verantwortung.
+
+Wird weniger gearbeitet, wenn Arbeit billiger wird? Das hängt von der Nachfrage ab. Ist sie gesättigt, sinkt der Aufwand: Niemand formatiert mehr Literaturlisten, nur weil es nichts mehr kostet. Ist sie es nicht, wächst sie mit dem Angebot, wie der Kohleverbrauch nach der sparsameren Dampfmaschine (Jevons-Paradox). Rückmeldung gehört nach dieser Lesart zur zweiten Art: Wer in Minuten eine Antwort bekommt, reicht öfter ein. Das wäre eine Erklärung dafür, dass das schnellere Übungsblatt am Semesterende keine Zeit übrig lässt (@sec-aufgaben).
+
+Für Stellen folgt daraus eine Vermutung, kein Befund. Dünner werden Tätigkeiten mit schwachem Bündel, etwa die Korrekturhilfe, die nur Punkte zählt. Erhalten bleiben Stellen, auf denen drei Bedingungen zusammenkommen [@garicano2026messy]: ungedeckte Nachfrage (Betreuung), Zugangshürden (Prüfungsberechtigung, Berufung) und Aufgaben, die sich nicht trennen lassen (Lehren, Prüfen, Verantworten). Erste Interviews in Unternehmen passen dazu: Wo KI den größten Nutzen brachte, verschmolzen Firmen Funktionen zu breiteren Rollen, statt Stellen zu streichen [@wilmers2026working].
+
+*Übertragung des Modells auf die Hochschule; für die Lehre nicht gemessen.*
+:::
+
+::: {.content-visible unless-format="html"}
+Wie das Bündel-Modell auf Stellen und Gremien der Hochschule wirkt, steht in der Online-Fassung: <https://th-koln-bartnik.github.io/genai4teaching/kapitel03-automation.html#sec-organisation>.
+:::
+
 ::: {.callout-tip title="Kernaussagen"}
 **Zu Lernziel 1: Aufgaben statt Berufe**
 
 1. Technik verändert vor allem Aufgaben, selten ganze Berufe. In der Lehre wandern Prüfen und Verwalten eher zur KI, Lehren, Beraten und Forschen werden unterstützt, und Qualitätskontrolle, KI-gestützte Lehrkonzepte und Weiterbildung kommen neu hinzu.
 2. Ob am Ende Zeit übrig bleibt, ist offen, denn die neuen Aufgaben können die Ersparnis aufzehren.
-3. Beim Bewerten handschriftlicher Abgaben liegt die Schwachstelle im Lesen, nicht im Raster; die menschliche Arbeit verlagert sich auf Erfassung und Stichprobe.
+3. Ob eine Aufgabe wandert, entscheidet auch ihr Bündel: Was mit anderen Aufgaben verwoben ist oder Verantwortung trägt, bleibt beim Menschen, auch wenn die KI es könnte.
 
 **Zu Lernziel 2: Arbeitsweisen**
 
@@ -273,6 +296,18 @@ Orchestrator
 Dämmerfabrik (*twilight factory*)
 
 *Beispiel:* Die Agenten erstellen die Übungsblätter allein und melden sich bei der Professorin nur, wenn eine Freigabe für die Lernplattform ansteht.
+:::
+
+::: {.sb-begriff begriff="k3-buendel"}
+schwaches und starkes Bündel (*weak and strong bundle*)
+
+*Beispiel:* Die Literaturliste gibt die Dozentin ab, die Korrektur behält sie, weil sie daraus die nächste Vorlesung ableitet.
+:::
+
+::: {.sb-begriff begriff="k3-autonomieschwelle"}
+Autonomieschwelle (*autonomy threshold*)
+
+*Beispiel:* Bei Programmieraufgaben mit automatischen Tests lohnt der menschliche Blick nicht mehr, bei Projektberichten schon.
 :::
 
 ::: {.sb-begriff begriff="k3b-dunkle-fabrik"}
