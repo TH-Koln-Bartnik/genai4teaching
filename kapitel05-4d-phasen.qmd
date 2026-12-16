@@ -442,7 +442,7 @@ Kosten je Expertenfrage
 :::
 :::
 
-::: {.content-visible unless-format="html"}
+::: {.content-visible when-format="html"}
 
 ![Kosten je Expertenfrage[^abb-ki-kosten]](images/druck/ki-kosten-qr.png){#fig-ki-kosten width="100%" fig-pos="htbp"}
 
@@ -485,6 +485,11 @@ Um ein gemeinsames Verständnis über Grundlagen herzustellen, ist es hilfreich,
 **Auflösung: eher ja.** Den Umgang mit KI lernen Studierende, wenn sie häufig und über das Semester verteilt damit arbeiten; das folgt den gut belegten Befunden zu verteiltem Üben. Die Empfehlung, gleich anzufangen und dann problembasiert zu erläutern, stützt sich auf diese Befunde und auf Erfahrung aus der Lehre, nicht auf einen direkten Vergleich der beiden Einstiege.
 :::
 
+::: {.content-visible unless-format="html"}
+**Beispiel.** Am Ende eines Theorieblocks zu Nachhaltigkeit in Lieferketten entwerfen die Studierenden mit einem Chatbot einen Projektplan für die ersten Schritte einer Cradle-to-Cradle-Strategie in einem Unternehmen, das sie kennen. Fünf vorgegebene Prompts führen vom Tutor-Prompt der Sammlung (@sec-prompts) über die Wahl des Unternehmens bis zum Zeitplan mit Aufwandsschätzungen; danach verbessern und diskutieren die Gruppen den Plan und ergänzen Risiken und Gegenmaßnahmen.
+:::
+
+::::: {.content-visible when-format="html"}
 #### Beispiel: KI-Übung in Präsenzveranstaltung am Ende eines Theorieblock zu Nachhaltigkeit in Lieferketten
 
 **Aufgabe:** Nicht lange schnacken, gleich anpacken! Mit der KI einen Projektplan für erste konkrete Schritte einer Nachhaltigkeitsstrategie erstellen (Edge Browser, Bing Copilot = GPT-4). Prompts zum Einstieg werden den Studierenden vorgegeben. Anfang mit:
@@ -499,6 +504,7 @@ Studierende sollen ein Unternehmen auswählen, bei dem sie schon einmal gearbeit
 * *Prompt #5*: *Mehr Details bitte: Erstelle Unteraufgaben für die jeweiligen Aufgabenpakete, jeweils auch wieder mit Aufwandsschätzungen.*
 
 Die Studierenden sollen den Projektplan dann weiter verbessern und diskutieren. Erweiternd können sie auch z. B. Projektrisiken, Indikatoren und Gegenmaßnahmen und Szenarien erheben und diskutieren.
+:::::
 
 ## Description: Wie sage ich der KI, was ich will? {#sec-description}
 
@@ -506,12 +512,8 @@ Description fragt, wie wir der KI klar sagen, was wir wollen (@tbl-4d): welches 
 Reasoning-Modelle planen ihren Weg selbst; der Prompt schreibt deshalb keine Tätigkeiten mehr vor, er legt Erfolg und Abnahme fest (@sec-how-to-speak).
 Vier Angaben tragen einen solchen Auftrag: Ziel, Grund, Material und Abnahmekriterium (@sec-prompt-components).
 
-In der Lehre kommt eine zweite Form hinzu.
-Ein Arbeitsauftrag bestellt ein Werkstück wie ein Quiz; bei Tutor und Simulation ist das Gespräch selbst das Produkt, und die Beschreibung legt Ablauf, Rolle und didaktische Hürden fest (@sec-prompts-teaching).
-Lange System-Prompts dieser Art schlägt das Modell vor; was der Bot leisten soll und was er nie tun darf, entscheiden Sie (@sec-prompts-schreiben-lassen).
-
-Beschreiben und Beurteilen greifen ineinander: Das Abnahmekriterium aus dem Prompt ist der Maßstab, an dem der nächste Abschnitt das Ergebnis misst.
-Vorlagen für beide Formen sammelt die Prompt-Sammlung (@sec-prompts).
+Bei Tutor und Simulation ist das Gespräch selbst das Produkt, und die Beschreibung legt Ablauf, Rolle und didaktische Hürden fest (@sec-prompts-teaching); Vorlagen sammelt die Prompt-Sammlung (@sec-prompts).
+Das Abnahmekriterium aus dem Prompt ist der Maßstab, an dem der nächste Abschnitt das Ergebnis misst.
 
 ## Discernment: Wie beurteile ich, was die KI liefert? {#sec-hallucinations}
 
@@ -695,6 +697,7 @@ Die empirische Forschung der Jahre 2025 und 2026 stützt diesen Umbau in fünf P
 Erstens verlieren klassische, asynchron geschriebene Aufgaben unter generativer KI ihre Aussagekraft, weil sie den Kompetenzerwerb eher verhindern als ihn nachzuweisen. @rismanchian2026 zeigen das an 3,2 Millionen Lerninteraktionen der Mathematikplattform ALEKS über zehn Jahre: Nach der Veröffentlichung von ChatGPT sinkt die Bearbeitungszeit für Aufgaben, deren Text sich in einen Chatbot kopieren lässt, um 2,8 % pro Quartal und kumuliert 26,9 % über elf Quartale bei Studierenden, und der dauerhafte Wissensgewinn aus diesen Aufgaben bleibt aus. Unter Aufsicht verschwindet der Effekt vollständig; die Zeitersparnis stammt also aus der KI-Nutzung, nicht aus schneller gewordenen Lernenden. @delikoura2025 ordnen diesen Befund in einen Rahmen ein: Ihre Synthese von 70 empirischen Studien beschreibt, wie technische Modellrisiken über die Interaktion zu Überabhängigkeit (*over-reliance*)[]{#sb-k5-ueberabhaengigkeit}, nachlassender eigenständiger Lernfähigkeit und einem Verlust an Lernenden-Agency (Selbststeuerung der Lernenden) werden, und benennt ausdrücklich die Bedrohung der Prüfungsvalidität. Der Umbau der Prüfung ist damit kein Vorsorgeargument, sondern die Antwort auf einen gemessenen Verlust.
 :::
 
+:::::: {.content-visible when-format="html"}
 :::: {.callout-note title="Anwendungsbeispiel: Mit KI steigen die Hausaufgabennoten, und die Klausurnoten fallen"}
 **Problem ohne KI.** Hausaufgaben sind Übung und Signal zugleich: Ihre Noten zeigen Lehrenden, wer den Stoff beherrscht, und das Korrigieren kostet Zeit.
 
@@ -707,6 +710,7 @@ Erstens verlieren klassische, asynchron geschriebene Aufgaben unter generativer 
 Quellen: @stromberg2026penalty; @smith2026sparkm50.
 
 ::::
+::::::
 
 ::: {.content-visible when-format="html"}
 Zweitens hängt der diagnostische Wert einer Aufgabe an ihrem Format: Offene Begründung bleibt aussagekräftig, Reproduktion und Wiedererkennung nicht. @hou2026 trennen in einem Drei-Arm-Experiment der Bauingenieur-Ausbildung folienbasiertes Lernen, ungeführte KI-Unterstützung und eine KI-Unterstützung, die durch ein fünfschrittiges Prompting-Gerüst strukturiert ist. Der Lernvorteil zeigt sich allein bei offenen Aufgaben, die Erklärung und Begründung verlangen, und verschwindet bei Multiple-Choice-Items; die ungeführte Bedingung schlägt die passiven Folien nicht. Formate, die auf Reproduktion setzen, messen unter KI-Bedingungen wenig; der Ertrag liegt in Aufgaben, die Schlussfolgern und Begründen sichtbar machen, also in denselben prozess- und mündlichkeitsnahen Formaten, die die vier Säulen vorschlagen.

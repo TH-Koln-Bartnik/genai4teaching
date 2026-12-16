@@ -75,7 +75,7 @@ Unter jeder Überschrift steht ein Steckbrief mit vier Angaben: die Lernstufe; d
 *Lernstufe:* Erinnern · *Lerntechnik:* testgestützt (hoch), verteilt (hoch) · *Rolle:* Tutor (@sec-tutor) · *Gestaltet von:* Lehrende
 
 ::: {.callout-note title="Prinzip"}
-Wer Gelerntes aus dem Gedächtnis abruft, behält es länger als wer es noch einmal liest. Nach fünf Minuten liegt das Wiederlesen noch vorn, nach zwei Tagen und nach einer Woche der Abruf [@roediger2006], und eine Metaanalyse über alle Vergleichsbedingungen bestätigt ihn: Übungstests schlagen das Wiederlesen und jede andere geprüfte Alternative, wobei Merkmale des Tests wie die Rückmeldung die Größe des Effekts mitbestimmen [@adesope2017]. Verteilt man die Abrufrunden über Tage, wächst der Gewinn weiter [@cepeda2006]; beide Techniken stehen bei @dunlosky2013 in der höchsten Nützlichkeitsstufe.
+Wer Gelerntes aus dem Gedächtnis abruft, behält es länger als wer es noch einmal liest, und verteilt über Tage wächst der Gewinn weiter; beide Techniken stehen bei @dunlosky2013 in der höchsten Nützlichkeitsstufe (@sec-lerntechniken).
 :::
 
 ::: {.callout-tip title="Empfehlung"}
@@ -85,7 +85,7 @@ Wenn Sie Studierenden ein Sprachmodell zum Wiederholen empfehlen, geben Sie ihne
 ::: {.callout-important title="Umsetzung, Stand 10/2026"}
 In einem englischsprachigen Modul zu Sustainable Supply Chain Management (nachhaltigem Lieferkettenmanagement), im Folgenden kurz Lieferkettenmodul, liegt auf jeder Wochenseite der Kerninhalt der Woche als reine Textdatei: das Problem des Kapitels, ein Satz der Woche, die Formeln, die gerechneten Beispiele aus Studentenleben, Fabrik und Lieferkette mit ihren Zahlen, typische Fehler und Übungsaufgaben ohne Lösung. Ein Anhang des Online-Skripts stellt dazu den Prompt *Quiz me* bereit; der Wortlaut steht in Anhang A (@sec-prompt-quiz-me). Studierende kopieren ihn in einen beliebigen Chat und hängen den Kerninhalt einer Woche an.
 
-Der Prompt legt fünf Dinge fest. Er beschränkt das Modell auf das eingefügte Material und das Lehrbuchkapitel, das es nennt, und verbietet erfundene Zahlen. Er gibt eine Reihenfolge vor: zuerst das Problem in Worten, dann die Formel in Worten, dann eine Rechnung mit den Zahlen eines Beispiels, in der ein Wert geändert ist, zuletzt eine Übungsaufgabe. Nach jeder Antwort sagt das Modell, ob sie stimmt, zeigt die Rechnung in höchstens vier Zeilen und benennt den typischen Fehler, falls einer vorliegt; die Lösung nennt es nie vor dem eigenen Versuch, auf Nachfrage zuerst nur einen Hinweis. Er bildet die Prüfung nach, die auf Papier stattfindet und Rechenaufgaben mit geänderten Werten neben Begriffsfragen stellt, und schließt jede Sitzung mit drei Aufgaben im Prüfungsformat und zwei Zeilen dazu, was noch einmal zu lesen ist. Und er verlangt Ehrlichkeit: Steht etwas nicht im Material, verweist das Modell auf den Kapitelabschnitt, statt zu raten. Ein zweiter, kurzer Prompt dreht die Richtung um und baut aus jedem typischen Fehler eine fehlerhafte Rechnung, die Studierende finden und korrigieren.
+[Der Prompt legt das Modell auf das eingefügte Material fest und verbietet erfundene Zahlen, gibt eine Reihenfolge vom Problem in Worten bis zur Übungsaufgabe vor, nennt die Lösung nie vor dem eigenen Versuch und bildet zum Schluss die Papierprüfung mit drei Aufgaben nach.]{.content-visible unless-format="html"}[Der Prompt legt fünf Dinge fest. Er beschränkt das Modell auf das eingefügte Material und das Lehrbuchkapitel, das es nennt, und verbietet erfundene Zahlen. Er gibt eine Reihenfolge vor: zuerst das Problem in Worten, dann die Formel in Worten, dann eine Rechnung mit den Zahlen eines Beispiels, in der ein Wert geändert ist, zuletzt eine Übungsaufgabe. Nach jeder Antwort sagt das Modell, ob sie stimmt, zeigt die Rechnung in höchstens vier Zeilen und benennt den typischen Fehler, falls einer vorliegt; die Lösung nennt es nie vor dem eigenen Versuch, auf Nachfrage zuerst nur einen Hinweis. Er bildet die Prüfung nach, die auf Papier stattfindet und Rechenaufgaben mit geänderten Werten neben Begriffsfragen stellt, und schließt jede Sitzung mit drei Aufgaben im Prüfungsformat und zwei Zeilen dazu, was noch einmal zu lesen ist. Und er verlangt Ehrlichkeit: Steht etwas nicht im Material, verweist das Modell auf den Kapitelabschnitt, statt zu raten. Ein zweiter, kurzer Prompt dreht die Richtung um und baut aus jedem typischen Fehler eine fehlerhafte Rechnung, die Studierende finden und korrigieren.]{.content-visible when-format="html"}
 
 Zwei Gestaltungsentscheidungen tragen den Lerneffekt. Die Arbeitsanweisung lautet, jede Antwort zuerst auf Papier zu schreiben und erst dann einzutippen; der Abruf findet also statt, bevor das Modell eingreift. Und weil jedes gerechnete Beispiel im Kerninhalt sein Ergebnis mitführt, können Studierende jede Zahl des Modells gegen eine Zahl der Lehrperson halten. Die Seite schließt mit dem Satz, was der Prompt nicht ersetzt: das Kapitel.
 
@@ -254,7 +254,7 @@ Ein Studienbüro erhält im Mittel 40 Anträge pro Woche, im Stapel liegen 120. 
 *Lernstufe:* Verstehen · *Lerntechnik:* testgestützt (hoch) beim Übungstutor, fragebasierte Ausarbeitung (mittel) beim sokratischen Tutor · *Rolle:* Tutor (@sec-tutor) · *Gestaltet von:* Lehrende; Studierende bei studentisch gebauten Tutoren
 
 ::: {.callout-note title="Prinzip"}
-Ein KI-Tutor wirkt über das, was er die Lernenden tun lässt, nicht über das, was er weiß. Wer selbst erklärt, Fragen beantwortet und Fehler korrigiert, lernt mehr als wer Erklärungen nur aufnimmt [@chi2014]. Ein Tutor, der Musterlösungen der Lehrenden kennt und Schritt für Schritt anleitet, statt zu lösen, übertraf in einem randomisierten Vergleich im Physikunterricht eine Präsenzstunde mit aktivem Lernen (*active learning*) [@kestin2025]. Ohne solche Leitplanken (*guardrails*) kehrt sich die Wirkung um: Schülerinnen und Schüler, die mit einem ungeschützten Chat übten, schnitten in der Prüfung ohne KI schlechter ab als die Kontrollgruppe [@bastani2025], und wer per Los Zugang zu einem Kurstutor bekam, der meist im voreingestellten Antwortmodus lief, schloss um 0,37 Standardabweichungen schlechter ab [@liu2026courseintegrated].
+Ein KI-Tutor wirkt über das, was er die Lernenden tun lässt, nicht über das, was er weiß. Wer selbst erklärt, Fragen beantwortet und Fehler korrigiert, lernt mehr als wer Erklärungen nur aufnimmt [@chi2014]. Mit Musterlösungen und schrittweiser Anleitung schlug ein Tutor die aktive Präsenzstunde; ohne Leitplanken (*guardrails*) kehrt sich die Wirkung um (@sec-evidenz).
 :::
 
 ::: {.callout-tip title="Empfehlung"}
@@ -441,7 +441,7 @@ Ein Händler bestellt bei drei Wochen Lieferzeit und prognostiziert mit dem Mitt
 *Lernstufe:* Anwenden · *Lerntechnik:* keine der drei; tragend sind simulationsbasiertes Lernen mit Gerüst und Projektlernen · *Rolle:* Simulator (@sec-simulator) · *Gestaltet von:* Studierende
 
 ::: {.callout-note title="Prinzip"}
-Simulationen gehören zu den wirksamsten Mitteln, komplexe Fähigkeiten in der Hochschule zu fördern; eine Metaanalyse über 145 Studien fand einen großen Gesamteffekt (g = 0,85), und Gerüste verstärkten ihn: Lernende mit wenig Vorwissen profitierten von Beispielen, Lernende mit viel Vorwissen von Reflexionsphasen [@chernikova2020]. Projektlernen hat gegenüber lehrerzentriertem Unterricht einen mittleren bis großen Effekt auf die Leistung (d = 0,71) [@chenyang2019].
+Simulationen fördern komplexe Fähigkeiten stark (g = 0,85 über 145 Studien), und Gerüste verstärken die Wirkung: Beispiele für Lernende mit wenig Vorwissen, Reflexionsphasen für Lernende mit viel [@chernikova2020]. Projektlernen hat gegenüber lehrerzentriertem Unterricht einen mittleren bis großen Effekt auf die Leistung (d = 0,71) [@chenyang2019].
 :::
 
 ::: {.callout-tip title="Empfehlung"}
@@ -472,7 +472,7 @@ Im Erstsemestermodul *Wissenschaftliches Arbeiten und Grundlagen der Projektarbe
 *Lernstufe:* Anwenden · *Lerntechnik:* keine der drei; tragend sind Projektlernen und die Rückmeldung durch Nutzende · *Rolle:* Tutor (@sec-tutor), der Interviewtrainer als Simulator (@sec-simulator) · *Gestaltet von:* Studierende
 
 ::: {.callout-note title="Prinzip"}
-Projektlernen hat gegenüber lehrerzentriertem Unterricht einen mittleren bis großen Effekt auf die Leistung [@chenyang2019]. Wenn Studierende ein Werkzeug für andere bauen, müssen sie ihr Wissen anwenden: Es muss sich gegen die Interessen und den Alltag einer Zielgruppe bewähren, die das Team erst kennenlernen muss. Rückmeldung wirkt umso stärker, je mehr Information sie enthält [@wisniewski2020]. Für ein Team, das baut, ist der Test mit Nutzenden[]{#sb-k6-test-nutzende} die Rückmeldung mit dem meisten Gehalt, denn er zeigt, wo und warum eine Person mit dem Werkzeug scheitert.
+Wenn Studierende ein Werkzeug für andere bauen, müssen sie ihr Wissen anwenden: Es muss sich gegen die Interessen und den Alltag einer Zielgruppe bewähren, die das Team erst kennenlernen muss. Rückmeldung wirkt umso stärker, je mehr Information sie enthält [@wisniewski2020]. Für ein Team, das baut, ist der Test mit Nutzenden[]{#sb-k6-test-nutzende} die Rückmeldung mit dem meisten Gehalt, denn er zeigt, wo und warum eine Person mit dem Werkzeug scheitert.
 :::
 
 ::: {.callout-tip title="Empfehlung"}
@@ -505,7 +505,7 @@ Was die Projekte nicht zeigen, ist ein Nutzen für die Ratsuchenden über die Te
 *Lernstufe:* Anwenden · *Lerntechnik:* keine der drei; tragend ist Projektlernen · *Rolle:* Copilot (@sec-copilot), Hiwi (@sec-hiwi) · *Gestaltet von:* Studierende
 
 ::: {.callout-note title="Prinzip"}
-Projektlernen hat gegenüber lehrerzentriertem Unterricht einen mittleren bis großen Effekt auf die Leistung [@chenyang2019]. Über eine Organisationsgrenze kommt eine Schwierigkeit hinzu, die @carlile2004 für Wissen zwischen Abteilungen beschreibt: Ein gemeinsames Vokabular genügt erst, wenn die Bedeutungen geklärt sind, und Wissen wird erst umgeformt, wenn beide Seiten Interessen und Folgen auf den Tisch legen.
+Zum Projektlernen (@sec-bsp-simulationen-studierende) kommt über eine Organisationsgrenze eine Schwierigkeit hinzu, die @carlile2004 für Wissen zwischen Abteilungen beschreibt: Ein gemeinsames Vokabular genügt erst, wenn die Bedeutungen geklärt sind, und Wissen wird erst umgeformt, wenn beide Seiten Interessen und Folgen auf den Tisch legen.
 :::
 
 ::: {.callout-tip title="Empfehlung"}

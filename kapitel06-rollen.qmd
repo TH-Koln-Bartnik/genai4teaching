@@ -486,7 +486,7 @@ rechnet und nicht nur abspielt.
 **Der 4D-Kreislauf beim Copilot.** Beim Copilot entscheidet die innere Schleife aus Beschreiben und Prüfen, weil Mensch und KI im Wechsel an derselben Aufgabe arbeiten.
 *Delegation:* Was eigene Arbeit bleibt, hängt am Lernziel; wer den Code verstehen soll, gibt das Schreiben nicht ganz ab [@balepur2026agents].
 *Description:* Beschrieben wird der Arbeitsweg, nicht nur das Produkt: Aufträge in Fachbegriffen, Änderungen einzeln annehmen, Erklärungen statt fertiger Fassungen anfordern.
-*Discernment:* Eine Begründungspflicht für jede übernommene Änderung senkt die Übernahme fehlerhafter Vorschläge [@tao2026justification], und der Abgleich mit dem eigenen Ergebnis zeigt, wo die zerklüftete Grenze verläuft (@sec-capabilities).
+*Discernment:* Jede übernommene Änderung wird begründet, und der Abgleich mit dem eigenen Ergebnis zeigt, wo die zerklüftete Grenze verläuft (@sec-capabilities).
 *Diligence:* Studierende dokumentieren, wie stark die KI mitgewirkt hat, etwa mit der Skala in @tbl-llm-scale.
 Die Begründungspflicht aus dem Prüfen wird so zur Regel der Delegation: Abgegeben wird nur, was man begründet übernehmen kann.
 [Den Kreislauf mit hervorgehobenem Engpass zeigt die [interaktive Fassung](interactions/4d-kreislauf.html?rolle=copilot).]{.content-visible when-format="html"}
@@ -530,6 +530,7 @@ Die Regel „Hinweise vor Lösungen“ hat inzwischen selbst eine Grenze bekomme
 **Sprachen lernen und Gespräche üben** lässt sich mit dem Sprachmodus der großen Chat-Anwendungen: Die KI spricht über ein beliebiges Thema in einer beliebigen Sprache und gibt etwa Feedback auf eine englische Präsentation [@jurran2025]. Für den Sprachunterricht an Hochschulen empfiehlt @tutton2025, Stärken und Schwächen solcher Werkzeuge gemeinsam mit den Studierenden zu erproben und den Unterricht so anzulegen, dass sich KI und Präsenzlehre ergänzen.
 :::
 
+::::: {.content-visible when-format="html"}
 ::: {.callout-note title="Stand bei Drucklegung, November 2026: Tutor-Angebote der Anbieter"}
 Welche Tutor-Funktionen die großen Anbieter bei Drucklegung in ihren Bildungsprodukten boten, als historischer Schnappschuss; alle Angaben stammen von den Anbietern selbst. Die Online-Seite „Forschungsstand“ führt die Liste fort.
 
@@ -538,6 +539,7 @@ Welche Tutor-Funktionen die großen Anbieter bei Drucklegung in ihren Bildungspr
 - **Anthropic:** ein Lernmodus, der Hinweise vor Lösungen setzt, und seit Juli 2026 ein Angebot für Lehrende mit Vorlagen für Rückmeldung und Kursmaterial [@anthropic2026teachers].
 - **Khan Academy:** Umbau von Khanmigo nach dem zweijährigen Feldexperiment ohne messbaren Zusatzeffekt: Tutor in der Aufgabe, keine Antwort vor dem ersten Versuch, Eingreifen nach dem Fehler [@khan2026firstchapter; @oreopoulos2026khanmigo].
 :::
+:::::
 
 ### Komplexer Physik Tutor mit Musterlösungen {#sec-complex-tutors}
 
@@ -567,7 +569,7 @@ Film: Ablauf des Physik-Tutors PS2 Pal[^abb-video-ps2pal-ablauf-online]
 
 Ein Tutor, der einen ganzen Kurs über ein Semester begleiten soll, braucht mehr als einen Prompt: eine **Wissensbasis** aus den eigenen Kursmaterialien, damit er aus dem Skript antwortet statt aus dem Netz (Retrieval-Augmented Generation); eine **Dialogschicht**, die Fragen entgegennimmt; **Leitplanken**, die bei offensichtlichen Prüfungsfragen auf Lernmaterial verweisen statt zu lösen; und ein **Gedächtnis** über Sitzungen hinweg, damit er Wiederholungsfragen zum passenden Zeitpunkt stellen kann (verteiltes Üben, @sec-lerntechniken). Alle großen Cloud-Anbieter stellen diese Bausteine als konfigurierbare Dienste bereit [@aws2025agentcore; @aws2025companion]; der BWL-Tutor aus der Kapiteleinleitung läuft so. Ein Pilotbetrieb mit kleinen Modellen kostet im niedrigen zweistelligen Eurobereich pro Monat. Die eigentliche Investition ist organisatorisch: digital vorliegende Materialien, ein didaktisch durchdachter System-Prompt, ein Datenschutzkonzept und ein Testplan, bevor Studierende den Tutor sehen.
 
-Drei Betriebserfahrungen aus dem Jahr 2026 zeigen, dass ein solcher Tutor nicht an der Technik scheitert oder gelingt. An der University of Maryland lief ein Tutor über die Kursmaterialien in den Kursen von 30 Lehrenden; nur 15 Prozent der berechtigten Studierenden nutzten ihn, drei Viertel ihrer Anfragen verlangten eine fertige Antwort, und die Noten der Berechtigten sanken, weil die Lehrenden ihn überwiegend als Antwortmaschine konfiguriert hatten [@liu2026courseintegrated]. An der Hochschule Rhein-Waal nutzten 62 Studierende auch einen sokratisch gebauten Tutor als Antwortmaschine, sobald er es zuließ [@gerber2026]. In einem Planspiel zum Operations Management dagegen nutzten 61 Prozent der Teams einen Assistenten mit eigenen Quellen, der die Regeln des Spiels erklärte statt die Entscheidungen zu treffen [@tani2026]. Entscheidend ist, was die Lehrenden als Standardverhalten einstellen und welche Operationen der Tutor den Lernenden abnimmt.
+Drei Betriebserfahrungen aus dem Jahr 2026 zeigen, dass ein solcher Tutor nicht an der Technik scheitert oder gelingt. An der University of Maryland und an der Hochschule Rhein-Waal wurden Tutoren über die eigenen Kursmaterialien als Antwortmaschine genutzt, in Maryland mit sinkenden Noten (@sec-fall-tutor-bwl). In einem Planspiel zum Operations Management dagegen nutzten 61 Prozent der Teams einen Assistenten mit eigenen Quellen, der die Regeln des Spiels erklärte statt die Entscheidungen zu treffen [@tani2026]. Entscheidend ist, was die Lehrenden als Standardverhalten einstellen und welche Operationen der Tutor den Lernenden abnimmt.
 
 ::: {.content-visible when-format="html"}
 :::: {.callout-note title="Anwendungsbeispiel: Ein Tutor-Bot liefert Lösungen, statt das Lernen zu begleiten"}
@@ -600,9 +602,9 @@ Der Prompt ist dabei nur eine Prüfschicht von mehreren. Wie im Schweizer-Käse-
 :::
 
 **Der 4D-Kreislauf beim Tutor.** Der Tutor wird einmal eingerichtet und dann von anderen genutzt; der Kreislauf hängt deshalb an der Beschreibung seines Verhaltens und an der Sorgfalt beim Einsatz, und er hat zwei Adressaten.
-*Delegation* betrifft die Studierenden: Was frage ich den Tutor, was löse ich selbst? Ermutigung allein ändert wenig, eine Anleitung zur tutoriellen Nutzung hob in einem Ökonometrie-Kurs die Prüfungsleistung [@gallegos2026].
-*Description* ist Sache der Lehrenden: Musterlösungen als Input (@sec-complex-tutors) und ein Verhalten, das Lösungen zurückhält. Unterschiedliche didaktische System-Prompts änderten in einem großen Experiment nichts am Lernergebnis [@barth2026steering]; die Zurückhaltung gehört deshalb zusätzlich in eine Aufsichtsinstanz (*supervisor*), die jede Antwort vor dem Versand prüft [@pisan2026withhold].
-*Discernment:* Vor der Freigabe muss der Tutor an einem Goldstandard bestehen, an von Fachleuten geprüften Musterantworten.
+*Delegation* betrifft die Studierenden: Was frage ich den Tutor, was löse ich selbst? Das muss angeleitet werden, Ermutigung allein reicht nicht (@sec-evidenz).
+*Description* ist Sache der Lehrenden: Musterlösungen als Input (@sec-complex-tutors) und ein Verhalten, das Lösungen zurückhält. Weil der Prompt allein das nicht durchsetzt, gehört die Zurückhaltung zusätzlich in eine Aufsichtsinstanz (*supervisor*), die jede Antwort vor dem Versand prüft [@pisan2026withhold].
+*Discernment:* Vor der Freigabe besteht der Tutor das Überhilfe-Audit.
 *Diligence:* Wer Studierenden einen Tutor bereitstellt, ist Betreiber im Sinn der KI-Verordnung [@wissenschaftsrat2026] (@sec-ki-vo), und der Tutor wirkt nur so gut, wie er in den Kurs eingebettet ist (@sec-evidenz).
 Ohne diese Einbettung sollte der Tutor nicht an Studierende gehen.
 [Den Kreislauf mit hervorgehobenem Engpass zeigt die [interaktive Fassung](interactions/4d-kreislauf.html?rolle=tutor).]{.content-visible when-format="html"}
@@ -670,9 +672,9 @@ Bei allen Simulatoren sichern eine klare didaktische Rahmung und ein Debriefing 
 
 **Der 4D-Kreislauf beim Simulator.** Beim Simulator hängt der Kreislauf an der Beschreibung der Figur und an der Prüfung, wie echt sie ist.
 *Delegation:* Welche Übung verträgt ein simuliertes Gegenüber, und welche braucht Menschen?
-*Description:* Rolle, Wissensstand und Verhalten der Figur festlegen und die Rollen trennen; mit getrennten Agenten für Patient, Tutor und Bewertung übten Medizinstudierende Gesprächsführung wirksamer als die Kontrollgruppe [@yang2026clinical].
-*Discernment:* Vor dem Einsatz prüfen, ob die Figur mehr als den Durchschnitt spielt, denn Sprachmodelle treffen das mittlere Verhalten von Menschen, nicht den Einzelfall [@kuric2026synthetic; @ahn2026surrogates].
-*Diligence:* Den Studierenden sagen, dass sie mit einem simulierten Durchschnitt üben, und das Debriefing selbst führen [@mollick2024a].
+*Description:* Rolle, Wissensstand und Verhalten der Figur festlegen und die Rollen trennen: Wer spielt, lehrt nicht, und wer lehrt, bewertet nicht.
+*Discernment:* Vor dem Einsatz prüfen, ob die Figur mehr als den Durchschnitt spielt.
+*Diligence:* Den Studierenden sagen, dass sie mit einem simulierten Durchschnitt üben, und das Debriefing selbst führen.
 Was die Prüfung der Echtheit nicht trägt, wird nicht als Übungsgegenüber delegiert.
 [Den Kreislauf mit hervorgehobenem Engpass zeigt die [interaktive Fassung](interactions/4d-kreislauf.html?rolle=simulator).]{.content-visible when-format="html"}
 
